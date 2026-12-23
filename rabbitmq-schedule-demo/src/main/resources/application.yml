@@ -1,0 +1,19 @@
+spring:
+  main:
+    banner-mode: off
+  rabbitmq:
+    host: 127.0.0.1
+    port: 5673
+    listener:
+      type: simple
+      simple:
+        prefetch: 1
+        default-requeue-rejected: false
+logging:
+  level:
+    root: warn
+    demo: info
+  pattern:
+    console: "%d{HH:mm:ss.SSS} [%thread] %msg%n"
+demo:
+  experiment: 1
