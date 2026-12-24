@@ -38,3 +38,7 @@ java -jar target/rabbitmq-schedule-demo-1.0.jar --demo.experiment=4
 在第三组运行期间打开 [管理页](http://127.0.0.1:15673)，本机临时实例使用默认 guest 账号和同名密码。在 Queues and Streams 查看 demo.match.stage2. 开头的独占队列。程序退出后连接关闭，临时队列自动删除。
 
 使用上面的 Docker 命令启动的实例，实验结束后执行 `docker stop match-demo-mq` 清理。
+
+## 连接池对照实验
+
+文章最后的[HTTP 连接池竞争实验](connection-pool-demo/)可以独立运行，无需 RabbitMQ。
